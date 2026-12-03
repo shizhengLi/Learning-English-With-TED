@@ -12,6 +12,7 @@ This repository contains materials for studying English.
 - Magazines: notes of English magazines like The Economist （杂志精读笔记，以《经济学人》为主）
   - Year 2024：全年精读过316篇《经济学人》文章
   - Year 2025：精读50+ 《经济学人》文章
+  - Year 2026：读的比较少，只有几篇《经济学人》
 - YouTube: subtitles and notes of YouTube videos （油管视频字幕和笔记）
 - Books: learning notes of English books （英文书籍读书笔记）
   - The Worlds I see by Fei-Fei Li （中文版已读完，李飞飞自传英文版（正在读，目前没时间继续读））
